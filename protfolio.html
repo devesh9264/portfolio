@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devesh Prasad Sah | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css\style.css"/>
+</head>
+<body>
+  <nav class="floating-nav" id="navbar">
+    <span class="nav-toggle" onclick="toggleNav()">☰</span>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header class="fade-in">
+    <div class="image-frame">
+      <img src="https://i.postimg.cc/90PSgfZt/1000050519.jpg" alt="Devesh Prasad Sah" class="pop-out-img">
+    </div>
+    <h1>Devesh Prasad Sah</h1>
+    <p class="typing">Student Developer</p>
+  </header>
+
+  <section id="about" class="fade-in">
+    <h2>About Me</h2>
+    <p>
+      I'm Devesh, a passionate student developer with a strong interest in front-end development,
+      UI/UX design, graphic design, and digital marketing.
+    </p>
+  </section>
+
+  <section id="tools" class="fade-in">
+    <h2>Tools & Technologies</h2>
+    <p>I regularly use the following tools to build and design:</p>
+    <ul style="list-style: none; padding-left: 0;">
+      <li class="tool-item"><i class='fas fa-code'></i> VS Code</li>
+      <li class="tool-item"><i class='fab fa-figma'></i> Figma</li>
+      <li class="tool-item"><i class='fas fa-code-branch'></i> Git & GitHub</li>
+      <li class="tool-item"><i class='fas fa-tools'></i> Chrome DevTools</li>
+      <li class="tool-item"><i class='fas fa-mobile-alt'></i> Canva / Adobe XD</li>
+    </ul>
+  </section>
+  
+  <section id="skills" class="fade-in">
+    <h2>Skills</h2>
+    <!-- Skills Bars -->
+    <div style="margin-bottom: 1rem;">
+      <strong>HTML/CSS</strong>
+      <div style="background: #ddd; border-radius: 5px; overflow: hidden;">
+        <div style="width: 85%; background: #0077cc; padding: 5px; color: white; text-align: center;">85%</div>
+      </div>
+    </div>
+    <div style="margin-bottom: 1rem;">
+      <strong>JavaScript</strong>
+      <div style="background: #ddd; border-radius: 5px; overflow: hidden;">
+        <div style="width: 70%; background: #0077cc; padding: 5px; color: white; text-align: center;">70%</div>
+      </div>
+    </div>
+    <div style="margin-bottom: 1rem;">
+      <strong>UI/UX Design</strong>
+      <div style="background: #ddd; border-radius: 5px; overflow: hidden;">
+        <div style="width: 80%; background: #0077cc; padding: 5px; color: white; text-align: center;">80%</div>
+      </div>
+    </div>
+    <div style="margin-bottom: 1rem;">
+      <strong>Graphic Design</strong>
+      <div style="background: #ddd; border-radius: 5px; overflow: hidden;">
+        <div style="width: 75%; background: #0077cc; padding: 5px; color: white; text-align: center;">75%</div>
+      </div>
+    </div>
+    <div style="margin-bottom: 1rem;">
+      <strong>Digital Marketing</strong>
+      <div style="background: #ddd; border-radius: 5px; overflow: hidden;">
+        <div style="width: 65%; background: #0077cc; padding: 5px; color: white; text-align: center;">65%</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="fade-in">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>Portfolio Website</h3>
+      <p>A personal portfolio site built to showcase my skills, creativity, and design sense as a student developer.</p>
+    </div>
+    <div class="project-card">
+      <h3>Coming Soon...</h3>
+      <p>I'm actively learning and will be adding real-world projects soon. Stay tuned!</p>
+    </div>
+    <div style="text-align:center; margin: 2rem 0;">
+      <a href="Devesh_Prasad_Sah_CV.pdf" onclick="openResumeModal(); return false;" download class="resume-btn">Download Resume</a>
+    </div>
+
+  </section>
+
+  <section id="contact" class="contact fade-in">
+    <h2>Contact</h2>
+    <p>Email me at: <a href="mailto:deveshsah123456789@gmail.com">deveshsah123456789@gmail.com</a></p>
+    <div class="social-links">
+      <p>Connect with me:</p>
+      <a href="https://instagram.com/devesh9264_" target="_blank" title="Instagram">
+        <i class="fab fa-instagram"></i> @devesh9264_
+      </a>
+      <a href="https://github.com/devesh9264" target="_blank" title="GitHub">
+        <i class="fab fa-github"></i> GitHub
+      </a>
+      <a href="https://linkedin.com/in/devesh9264" target="_blank" title="LinkedIn">
+        <i class="fab fa-linkedin"></i> LinkedIn
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Devesh Prasad Sah. All rights reserved.</p>
+  </footer>
+
+  <button id="backToTop" title="Go to top">↑</button>
+
+<div id="resumeModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); z-index:9999; align-items:center; justify-content:center;">
+  <div style="background:#fff; max-width:90%; width:800px; height:90%; border-radius:10px; position:relative; overflow:hidden; display:flex; flex-direction:column;">
+    <button onclick="closeResumeModal()" style="position:absolute; top:10px; right:10px; background:red; color:white; border:none; padding:5px 10px; font-size:16px; border-radius:4px; cursor:pointer;">× Close</button>
+    <iframe src="Devesh_Prasad_Sah_CV.pdf" style="flex-grow:1; width:100%; border:none;"></iframe>
+  </div>
+</div>
+<script>
+  
+    function toggleNav() {
+      const nav = document.getElementById('navbar');
+      nav.classList.toggle('open');
+    }
+
+    const elements = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    });
+    elements.forEach(el => observer.observe(el));
+
+    const backToTop = document.getElementById('backToTop');
+    window.onscroll = function() {
+      if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        backToTop.style.display = 'flex';
+      } else {
+        backToTop.style.display = 'none';
+      }
+    };
+    backToTop.onclick = function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
+    const sections = document.querySelectorAll("section[id]");
+    const navLinks = document.querySelectorAll(".floating-nav a");
+    window.addEventListener("scroll", () => {
+      let current = "";
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 90;
+        if (pageYOffset >= sectionTop) {
+          current = section.getAttribute("id");
+        }
+      });
+      navLinks.forEach(link => {
+        link.classList.remove("active");
+        if (link.getAttribute("href").includes(current)) {
+          link.classList.add("active");
+        }
+      });
+    });
+
+  function openResumeModal() {
+    document.getElementById('resumeModal').style.display = 'flex';
+  };
+
+  function closeResumeModal() {
+    document.getElementById('resumeModal').style.display = 'none';
+  };
+
+</script>
+</body>
+</html>
